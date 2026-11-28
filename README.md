@@ -65,12 +65,8 @@
     - [VRCNativeFTManager](https://github.com/limit7412/VRCNativeFTManager)
       - VRC向けネイティブフェイストラッキング用汎用NDMFプラグイン
       - C# + Unity（VRChat）+ [NDMF](https://github.com/bdunderscore/ndmf) + [Modular Avatar](https://modular-avatar.nadena.dev/ja)
-    
+            
      </details>
-    <!--     - [（wip）VRCServiceStatusPanel](https://github.com/limit7412/VRCServiceStatusPanel)
-      - VRChatワールド向け関連サービス障害情報表示パネルアセット + バックエンド
-      - app: [Udon#](https://creators.vrchat.com/worlds/udon/udonsharp/) + Unity（VRChat）
-      - backend: AWS Lambda + Cloudflare R2 + Crystal + Pulumi --> 
       
   - Desktop APP
     <details>
@@ -78,7 +74,8 @@
      
     - [KxNotifyUtils](https://github.com/limit7412/KxNotifyUtils)
       - [XSOverlay](https://store.steampowered.com/app/1173510/XSOverlay/?l=japanese)向け通知ユーティリティ
-      - Crystal
+      - app: Crystal
+      - backend: AWS Lambda + Cloudflare R2 + Crystal + Pulumi
     - [VRCToolsDataSync](https://github.com/limit7412/VRCToolsDataSync)
       - VRChat関連デスクトップアプリの端末固有データ同期ツール
       - C#
