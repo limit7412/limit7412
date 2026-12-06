@@ -100,10 +100,12 @@
     - [oxymoron.link](https://github.com/limit7412/oxymoron.link)
       - ドメイン([oxymoron.link](https://oxymoron.link))用トップページ
       - CloudFlare Wokers + TypeScript
-
     - [（更新/運用停止）web_ebook_server_sample](https://github.com/limit7412/web_ebook_server_sample)
       - Web版電子書籍配信システムの[ブログ](https://techdo.hatenablog.com/entry/2020/12/25/103000)用サンプル実装
       - CloudFront + AWS Lambda（Lambda@Edge） + TypeScript + Serverless Framework
+    - [（更新/運用停止）newgenerations.im](https://github.com/limit7412/newgenerations.im)
+      - ドメイン([newgenerations.im](https://oxymoron.link))用トップページ（失効済）
+      - Kotlin/JS + react + netlify
 
      </details>
      
