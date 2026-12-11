@@ -89,6 +89,9 @@
     - [KxFrameControllerManager](https://github.com/limit7412/KxFrameControllerManager)
       - Steam Frame用コントローラー管理ユーティリティ
       - Crystal
+    - [ovr_overlaykit_cr](https://github.com/limit7412/ovr_overlaykit_cr)
+      - OpenVR（SteamVR）向けのOpenVRダッシュボード向けUIライブラリ
+      - Crystal  
    
      </details>
      
@@ -112,7 +115,7 @@
   - Other
     <details>
       <summary>list</summary>
-     
+
     - lambda-XXX-sls
       - AWS Lambdaのカスタムランタイムのサンプル実装群
 
