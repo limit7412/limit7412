@@ -18,7 +18,7 @@
 #### work
   - Go
 #### private
-  - Crystal, Scala（Native）, C#（VRChat）
+  - Crystal, C#（VRChat）
 
 ### repository
 <details>
